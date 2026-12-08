@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "title": {
+    "en": "mk43 plugins",
+    "zh": "mk43 插件"
+  },
+  "plugins": [
+    {
+      "name": "prompt-palette",
+      "title": {
+        "en": "Prompt Palette",
+        "zh": "提示词速递"
+      },
+      "description": {
+        "en": "Searches the web for short prompts around your conversation (with sources); automation tasks refresh a curated section; built-in usage stats; one-click insertion.",
+        "zh": "按当前对话联网找可用的短提示词（带来源）；自动化任务可更新精选，自带使用统计，一键插入输入框。"
+      },
+      "icon": "icons/prompt-palette.svg",
+      "author": "mk43",
+      "homepage": "https://github.com/mk43/prompt-palette#readme",
+      "repository": {
+        "url": "https://github.com/mk43/prompt-palette"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796730846,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/mk43/prompt-palette",
+            "commit": "87de61b83015eca46ae054fbd13e658721aa066c"
+          }
+        }
+      ]
+    }
+  ]
+}
