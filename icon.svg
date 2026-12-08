@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Prompt Palette">
+  <defs>
+    <linearGradient id="pp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B8CFF"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#pp-bg)"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 23h20"/>
+    <path d="M18 31h13"/>
+    <path d="M18 39h9"/>
+  </g>
+  <path d="M45 20l2.6 6.2L54 28.8l-6.4 2.6L45 37.6l-2.6-6.2L36 28.8l6.4-2.6z" fill="#FFFFFF" opacity="0.95"/>
+  <path d="M47 40l1.5 3.5L52 45l-3.5 1.5L47 50l-1.5-3.5L42 45l3.5-1.5z" fill="#FFFFFF" opacity="0.7"/>
+</svg>

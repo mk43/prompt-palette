@@ -1,0 +1,4 @@
+# Prompt Palette bundle: Host routes and tools plus the Web composer panel.
+- insert:
+    - id: prompt-palette
+      name: 'prompt-palette'
